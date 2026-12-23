@@ -7,8 +7,11 @@ I build on blockchains — mostly **Solana**, plus some **EVM / Solidity** — a
 
 | Event | Project | Result |
 |---|---|---|
-| Colosseum **Crypto World's Fair** — Superteam Japan × enXross by Tokyo Dome side track (2026) | [OshiPool](https://github.com/doctornanafushi/oshipool) | **7th Prize** |
-| XRPL Hackathon at Blockchain Kaigi 2026 (Tokyo) | — | Upcoming (Dec 2026) |
+## 🏆 Achievements
+- 🥉 **3rd place** — True Markets × DevSpot "Build the Next Fintech App" (2026)
+  [FairFill](https://github.com/doctornanafushi/fairfill): fair prices for tokenized stocks on Solana, built on True Markets Gateway
+- **7th place** — Superteam Japan × enXross side track, Crypto World's Fair (2026)
+  OshiPool
 
 ## 🛠 Projects
 
